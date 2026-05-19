@@ -1,22 +1,16 @@
-# Healthify Backend System
+# React + Vite
 
-Follow these steps to deploy and train the V2 X-ray diagnostic engine.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-STEP 1: pip install -r requirements.txt
+Currently, two official plugins are available:
 
-STEP 2: Download NIH dataset:
-  kaggle datasets download -d nih-chest-xrays/data
-  OR manual: kaggle.com/datasets/nih-chest-xrays/data
-  Extract to data/nih_xray/ so it has:
-    data/nih_xray/Data_Entry_2017.csv
-    data/nih_xray/train_val_list.txt
-    data/nih_xray/images_001/images/ ... images_012/
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-STEP 3: python xray_train_v2.py
-  (3-5 hrs GPU, expects 78-87%)
-  Creates: checkpoints/xray_efficientnet_b3.pth
+## React Compiler
 
-STEP 4: Set ANTHROPIC_API_KEY in .env for instant fallback
-  (works immediately without training)
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-STEP 5: python app.py
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
