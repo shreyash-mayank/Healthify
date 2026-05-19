@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthfy</title>
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter", sans-serif;
+        }
+
+        body {
+            background: #f6f7f6;
+            color: #222;
+        }
+
+        /* NAVBAR */
+        .nav {
+            background: #2f6f68;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom-left-radius: 25px;
+            border-bottom-right-radius: 25px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        /* HERO TEXT */
+        .hero {
+            text-align: center;
+            padding: 50px 20px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            font-weight: 500;
+        }
+
+        .hero span {
+            color: #5f8f88;
+        }
+
+        .hero p {
+            margin-top: 10px;
+            color: #777;
+            font-size: 15px;
+        }
+
+        /* MAIN FEATURE */
+        .feature {
+            width: 85%;
+            max-width: 1100px;
+            min-height: 70vh;
+
+            margin: 50px auto;
+            padding: 60px;
+
+            background: linear-gradient(135deg, #5f8374, #6f9b8a);
+            border-radius: 35px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+        }
+
+        /* CONTENT */
+        .feature-content {
+            width: 100%;
+            max-width: 700px;
+            text-align: center;
+            color: white;
+        }
+
+        .feature-content h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        /* INPUT */
+        .input-box {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        .input-box input,
+        .input-box textarea {
+            width: 100%;
+            padding: 16px;
+            border-radius: 15px;
+            border: none;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .input-box textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        .submit-btn {
+            padding: 16px 32px;
+            border-radius: 30px;
+            border: none;
+            background: black;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            width: fit-content;
+            margin: 0 auto;
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.05);
+            background: #333;
+        }
+
+        /* RESULT BOX */
+        .result-box {
+            margin-top: 25px;
+            padding: 30px;
+            border-radius: 20px;
+
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+
+            text-align: left;
+            color: white;
+        }
+
+        .result-box h3 {
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .result-box ul {
+            margin-left: 20px;
+            list-style-type: none;
+        }
+
+        .result-box li {
+            font-size: 16px;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        /* WARNING ALERT */
+        .warning-alert {
+            background: rgba(255, 193, 7, 0.2);
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            font-size: 15px;
+            color: #fff9e6;
+            text-align: left;
+        }
+
+        .warning-alert strong {
+            color: #ffc107;
+        }
+
+        /* CHAT BUBBLES */
+        .history-box {
+            margin-top: 30px;
+            text-align: left;
+            max-height: 300px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .chat-entry {
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 15px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .chat-patient {
+            background: rgba(255, 255, 255, 0.1);
+            border-bottom-left-radius: 2px;
+            margin-right: 40px;
+        }
+
+        .chat-agent {
+            background: rgba(47, 111, 104, 0.6);
+            border-bottom-right-radius: 2px;
+            margin-left: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            margin: 40px 0;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .feature {
+                padding: 30px;
+                min-height: 80vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="nav">
+        <div class="logo">Healthfy</div>
+    </div>
+
+    <div class="hero">
+        <h1><span>Smarter health</span><br>starts with understanding</h1>
+        <p>Advanced Clinical Diagnostic Interface (v5.0)</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-content">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+        </div>
+    </div>
+
+    <div class="footer">
+        Designed to support medical reasoning, not replace professional advice.
+    </div>
+
+</body>
+
+</html>

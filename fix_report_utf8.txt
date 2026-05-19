@@ -1,0 +1,53 @@
+﻿============================================================
+  HealthAI ù Offline Engine Diagnosis
+============================================================
+
+[1/6] Checking required packages...
+[2/6] Checking model files...
+  (not found) outputs_v4/best_model_v4.pt
+  (not found) profiler_v4/tfidf_profiler_v4.pkl
+  (not found) outputs_v4/tokenizer_v4/tokenizer_config.json
+[3/6] Checking predict files...
+[4/6] Checking app.py...
+[5/6] Checking port 5000...
+  Something is running on port 5000.
+  Try opening http://localhost:5000/health in your browser.
+  If you see a response, Flask is running but your frontend URL may be wrong.
+[6/6] Checking frontend for API URL...
+
+============================================================
+  DIAGNOSIS REPORT
+============================================================
+
+  OK (12 checks passed):
+    Package 'flask' ù OK
+    Package 'flask_cors' ù OK
+    Package 'torch' ù OK
+    Package 'transformers' ù OK
+    Package 'sklearn' ù OK
+    Package 'numpy' ù OK
+    Found: outputs/best_model.pt (433.4 MB) ù v3 model weights (fallback)
+    Found: profiler/tfidf_profiler.pkl (1.1 MB) ù v3 TF-IDF profiler (fallback)
+    Found: checkpoints/tokenizer/tokenizer_config.json (0.0 MB) ù v3 tokenizer (fallback)
+    Found: healthai_predict_v4.py
+    Found: app.py
+    Port 5000 is open ù something IS running on it.
+
+  PROBLEMS FOUND (1):
+
+  Problem 1:   WARNING: app.py does not have CORS enabled. Frontend JS calls will be blocked.
+
+============================================================
+  HOW TO FIX ù in order:
+============================================================
+
+  Step 1: Add CORS to app.py.
+    Run: pip install flask-cors
+    Add to top of app.py:
+      from flask_cors import CORS
+      CORS(app)
+
+============================================================
+  After fixing all issues, run: python app.py
+  Then check: http://localhost:5000/health
+============================================================
